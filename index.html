@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindIt - Lost & Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">Find<span>It.</span></h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#lost">Lost Items</a></li>
+            <li><a href="#found">Found Items</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <a href="#report" class="nav-button">Report an Item</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero" id="home">
+        <p class="tagline">YOUR CAMPUS, CONNECTED</p>
+
+        <h2>Lost something?<br>
+            <span>Let's find it together.</span>
+        </h2>
+
+        <p class="description">
+            A simple platform to report lost belongings
+            and reunite people with their missing items.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#lost" class="primary-btn">Find an Item</a>
+            <a href="#report" class="secondary-btn">Report Lost Item</a>
+        </div>
+    </section>
+
+    <section class="features" id="about">
+
+        <div class="feature-card">
+            <h3>01. Report Lost</h3>
+            <p>Tell others about an item you have misplaced.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>02. Report Found</h3>
+            <p>Help someone recover an item you have found.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>03. Reunite</h3>
+            <p>Connect lost belongings with their owners.</p>
+        </div>
+
+    </section>
+
+    <section class="items-section" id="lost">
+
+        <h2>Recently Reported Items</h2>
+        <p>Explore items reported by campus students.</p>
+
+        <input
+            type="text"
+            id="search-input"
+            class="search-bar"
+            placeholder="Search by item name or location..."
+        >
+
+        <div id="item-list" class="item-list">
+        </div>
+
+    </section>
+
+    <section class="report-section" id="report">
+
+        <h2>Report an Item</h2>
+
+        <form id="report-form">
+
+            <input type="text" id="item-name"
+                placeholder="Enter item name" required>
+
+            <select id="item-status" required>
+                <option value="">Select item status</option>
+                <option value="Lost">Lost</option>
+                <option value="Found">Found</option>
+            </select>
+
+            <input type="text" id="item-location"
+                placeholder="Where was it lost or found?" required>
+
+            <textarea id="item-description"
+                placeholder="Describe the item" required></textarea>
+
+            <button type="submit">Submit Report</button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 FindIt | Helping Lost Things Find Their Way Home.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
